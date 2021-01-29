@@ -349,3 +349,8 @@ routing-options {
     autonomous-system {{ VNF_BGP_AS }};
 }
 ```
+
+```sh
+# generate.sh
+ansible-playbook vepg_cf_generation.yaml -e "@../out/ansible_param.json"
+```
