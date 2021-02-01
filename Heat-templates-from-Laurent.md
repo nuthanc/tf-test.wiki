@@ -5,6 +5,7 @@
 * https://ssd-git.juniper.net/sre/vepc-end2end-test/-/blob/master/vepg-heat-templates/vsfo_cp_bgp.yaml.j2
 * https://ssd-git.juniper.net/sre/vepc-end2end-test/-/blob/master/vepg-config-files/vsfo_cp_config.txt.j2
 * https://ssd-git.juniper.net/sre/vepc-end2end-test/-/tree/master/vsrx
+* Env: https://ssd-git.juniper.net/sre/vepc-end2end-test/-/blob/master/vepg-heat-templates/common-vars.yaml
 
 ### Cmd
 ```sh
