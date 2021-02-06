@@ -29,3 +29,7 @@ max_template_size=8388608
 max_request_body_size=8388608
 max_resources_per_stack=50000
 ```
+
+### Strategy
+* Use one template file to render multiple files
+* Use a parameter in template file like NUM_PER_FILE
